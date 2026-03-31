@@ -6,8 +6,11 @@ Claude Code で動く Web 制作特化のパーソナルスタジオプラグイ
 ## インストール
 
 ```bash
-# プラグインをインストールしたいディレクトリで実行
-claude plugin install <このリポジトリのパス or URL>
+# 1. マーケットプレイスとして登録
+claude plugin marketplace add https://github.com/あなたのユーザー名/web-studio
+
+# 2. プラグインをインストール
+claude plugin install studio@web-studio
 ```
 
 ## 起動
